@@ -18,11 +18,11 @@ Flutter/Dart developer and MSc Cybersecurity student at the University of Cheste
 - Tuned the rules to drop a false positive on normal mistyped passwords, confirming they fire on the attack but stay quiet on benign activity
 - Detection-as-code: the custom rules, attack scripts and setup scripts are all in the repo
 
-**[Flash Chat](https://github.com/eCaleb/flash_chat)**: real-time group chat with Firebase, voice messages, image and PDF sharing, and English and Spanish support.
-
 **[Bowen Student Portal](https://github.com/eCaleb/bowen-student-portal)**: a Flutter prototype of a university portal with course registration, fees, e-learning and hostel booking, plus an end-to-end login test.
 
 **[Smart Home Controller](https://github.com/eCaleb/smart-home-controller)**: a Flutter app that controls simulated IoT devices in Cisco Packet Tracer, with Firebase sign-in and a Python (Flask) bridge.
+
+**[Exam Scheduling App](https://github.com/eCaleb/exam-scheduling-app)**: a role-based Flutter and Firebase scheduler with separate admin, faculty and student dashboards for managing courses, exams and rooms, plus a calendar view.
 
 ## Skills
 
