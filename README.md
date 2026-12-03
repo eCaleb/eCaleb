@@ -22,7 +22,7 @@ Flutter/Dart developer and MSc Cybersecurity student at the University of Cheste
 
 **[Bowen Student Portal](https://github.com/eCaleb/school)**: a Flutter prototype of a university portal with course registration, fees, e-learning and hostel booking, plus an end-to-end login test.
 
-**[Smart Home Controller](https://github.com/eCaleb/my_http_project)**: a Flutter app that controls simulated IoT devices in Cisco Packet Tracer, with Firebase sign-in and a Python (Flask) bridge.
+**[Smart Home Controller](https://github.com/eCaleb/smart-home-controller)**: a Flutter app that controls simulated IoT devices in Cisco Packet Tracer, with Firebase sign-in and a Python (Flask) bridge.
 
 ## Skills
 
