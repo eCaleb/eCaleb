@@ -20,7 +20,7 @@ Flutter/Dart developer and MSc Cybersecurity student at the University of Cheste
 
 **[Flash Chat](https://github.com/eCaleb/flash_chat)**: real-time group chat with Firebase, voice messages, image and PDF sharing, and English and Spanish support.
 
-**[Bowen Student Portal](https://github.com/eCaleb/school)**: a Flutter prototype of a university portal with course registration, fees, e-learning and hostel booking, plus an end-to-end login test.
+**[Bowen Student Portal](https://github.com/eCaleb/bowen-student-portal)**: a Flutter prototype of a university portal with course registration, fees, e-learning and hostel booking, plus an end-to-end login test.
 
 **[Smart Home Controller](https://github.com/eCaleb/smart-home-controller)**: a Flutter app that controls simulated IoT devices in Cisco Packet Tracer, with Firebase sign-in and a Python (Flask) bridge.
 
